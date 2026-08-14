@@ -140,7 +140,7 @@ export default function About({ theme }) {
               {education.map((edu, idx) => (
                 <div key={idx} className="relative pl-8">
                   {/* Timeline bullet */}
-                  <div className={`absolute left-0 top-1.5 w-6.5 h-6.5 rounded-full flex items-center justify-center -translate-x-[11px] border-4 ${
+                  <div className={`absolute left-3 top-1.5 w-6.5 h-6.5 rounded-full flex items-center justify-center -translate-x-1/2 border-4 ${
                     theme === 'light' ? 'bg-white border-blue-500' : theme === 'dark' ? 'bg-slate-900 border-indigo-500' : 'bg-purple-950 border-pink-500'
                   }`}>
                     <div className="w-1.5 h-1.5 rounded-full bg-current text-slate-400" />
